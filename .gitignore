@@ -1,0 +1,20 @@
+# Virtual environment (matches your specific folder name)
+fastapienv/
+venv/
+.venv/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables & secrets
+.env
+.env.*
+
+# IDE & OS files (already partially in your file)
+.idea/
+.vscode/
+*.db
+*.sqlite3
